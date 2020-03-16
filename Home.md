@@ -1,4 +1,4 @@
 Welcome to the iamlazy-server wiki!
 
-[[Api specification]]
+[[Api specification]]   
 [[Java Coding Guideline]]
